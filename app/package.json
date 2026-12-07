@@ -16,7 +16,7 @@
     "esm": "^3.2.25",
     "file-saver": "^2.0.5",
     "plotly.js-cartesian-dist-min": "^2.13.1",
-    "vue": "^2.7.6",
+    "vue": "^3.0.0",
     "vue-axios": "^3.4.1",
     "vue-plotly": "^1.1.0",
     "vue-router": "^3.5.4",
